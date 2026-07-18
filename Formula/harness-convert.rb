@@ -6,8 +6,8 @@ class HarnessConvert < Formula
 
   desc "Relocate a coding-agent session across harnesses and resume it natively"
   homepage "https://hc.agentlab.in"
-  url "https://github.com/harshitsinghbhandari/harness-convert/releases/download/v0.2.1/harness_convert-0.2.1.tar.gz"
-  sha256 "40b73104a134dbd1380f0d2544f1fa626ffa0b2db3af94960640e9b2362ad67e"
+  url "https://github.com/harshitsinghbhandari/harness-convert/releases/download/v0.2.2/harness_convert-0.2.2.tar.gz"
+  sha256 "558986ad4fa0991f0c443bbd9b8d80c8cb158eeb55dc4abd4fd1166bda393546"
   license "MIT"
 
   depends_on "python@3.14"
